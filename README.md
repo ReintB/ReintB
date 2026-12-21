@@ -13,8 +13,6 @@ I like creating practical tools that solve real-world problems, especially turni
 ## About Me
 
 - 🎓 Applied Bachelor in Automation Engineering Technology, Diponegoro University (2025 – present)
-- 👨‍🏫 Teaching Assistant for Algorithms & Programming
-- 🤝 Junior Staff in Public Relations at PRMK SV Undip, and in Robotics (Program Division) at HIMATRO
 - 💡 Interested in front-end and back-end development, UI/UX, AI, and machine learning
 
 ## Tech Stack

@@ -34,10 +34,4 @@ Also: shadcn/ui, Radix UI, Framer Motion, Google Gemini, Vercel AI SDK
 
 **Client & business sites:** [Patra Energy Solution](https://patraenergysolution.com/) · [Reint Bakery](https://reint-bakery.vercel.app/)
 
-## GitHub Contributions
-
-[![ReintB's contribution graph](https://ghchart.rshah.org/ReintB)](https://github.com/ReintB)
-
----
-
 💬 Got an idea, an opportunity, or just want to say hello? Email me at **reintbarus@gmail.com**.

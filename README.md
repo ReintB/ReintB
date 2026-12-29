@@ -14,11 +14,8 @@ I like creating practical tools that solve real-world problems, especially turni
 
 ## About Me
 
-- 🎓 Applied Bachelor in Automation Engineering Technology, Diponegoro University (2025 – present)
-- 🧑‍🏫 Teaching Assistant for Algorithms & Programming
-- 🤖 3rd Place, Transporter Robot Competition at Elektro Expo POLINES 2026
-- 🏅 Best Presentation and Robot Showcase Award (Creative Robot Category) at Unlimited 2026
-- 💡 Interested in robotics, automation, front-end and back-end development, UI/UX, AI, and machine learning
+- Applied Bachelor in Automation Engineering Technology, Diponegoro University (2025 – present)
+- Interested in robotics, automation, front-end and back-end development, UI/UX, AI, and machine learning
 
 ## Tech Stack
 
